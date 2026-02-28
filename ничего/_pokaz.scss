@@ -1,0 +1,125 @@
+.container{
+    width: 1110px;
+    height: 851px;
+    margin: 120px auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    .title{
+        width: 100%;
+        height: 29px;
+        text-align: center;
+        font-weight: 400;
+        font-size: 21px;
+        font-family: "Open Sans", sans-serif;
+
+    }
+    .title2{
+        width: 100%;
+        height: 41px;
+        font-weight: 700;
+        font-size: 30px;
+        text-align: center;
+        margin-top: 15px;
+    }
+    .menu{
+        width: 100%;
+        height: 61px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-top: 60px;
+        .cv{
+            width: 165px;
+            height: 55px;
+            border: 1px solid gray;
+            font-family: "Open Sans", sans-serif;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            background-color: #fff;
+            z-index: 2;
+
+        }
+        .cv1{
+            width: 165px;
+            height: 55px;
+            background-color: #333333;
+            color: white;
+            font-family: "Open Sans", sans-serif;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+        }
+
+    }
+    .kart{
+        width: 100%;
+        height: 590px;
+        flex-wrap: wrap;
+        display: flex;
+        justify-content: space-between;
+        align-content: space-between;
+        margin-top: 55px;
+        .foto1{
+            width: 350px;
+            height: 280px;
+        }
+        .foto2{
+            width: 350px;
+            height: 280px;
+        }
+        .foto3{
+            width: 350px;
+            height: 280px;
+        }
+        .foto4{
+            width: 350px;
+            height: 280px;
+        }
+        .foto5{
+            width: 350px;
+            height: 280px;
+        }
+        .foto6{
+            width: 350px;
+            height: 280px;
+        }
+        
+    }
+    .img2{
+        width: 100%;
+        height: 100%;
+    }
+    .menu2{
+        width: 100%;
+        height: 61px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-top: -57px;
+        margin-left: 3px;
+        .cv2{
+            width: 165px;
+            height: 55px;
+            border: 1px solid gray;
+            font-family: "Open Sans", sans-serif;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+
+        }
+        .cv3{
+            width: 165px;
+            height: 55px;
+            font-family: "Open Sans", sans-serif;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+} 

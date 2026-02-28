@@ -1,0 +1,44 @@
+.sovet {
+    width: 1110px;
+    height: 626px;
+    margin: 120px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    .stat {
+        width: 350px;
+        height: 29px;
+        font-weight: 400;
+        font-size: 21px;
+        font-family: "Open Sans", sans-serif;
+        text-align: center;
+    }
+    .titttle{
+        width: 1110px;
+        height: 41px;
+        font-weight: 700;
+        font-size: 30px;
+        font-family: "Noto Serif", serif;
+        text-align: center;
+    }
+    .photos{
+        width: 1110px;
+        height: 370px;
+        display: flex;
+        justify-content: space-between;
+    }
+    .simple{
+        width: 255px;
+        height: 51px;
+        font-weight: 500;
+        font-size: 18px;
+        background-color: #333333;
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Open Sans", sans-serif;
+    }
+}

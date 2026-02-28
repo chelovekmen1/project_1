@@ -1,0 +1,171 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.fon {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  font-family: "Open Sans", sans-serif;
+
+  .img {
+    width: 100%;
+    display: block;
+    max-height: 100vh;
+    object-fit: cover;
+  }
+
+  .logo {
+    margin-right: 65px;
+    z-index: 2;
+  }
+
+  .header {
+    margin-top: -670px;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    min-width: 100px;
+    align-content: center;
+    flex-wrap: wrap;
+    z-index: 2;
+  }
+
+  .t {
+    margin-top: 18px;
+    padding: 0;
+    margin-right: 65px;
+    color: #fff;
+    z-index: 2;
+    
+
+  }
+  .t3{
+    margin-top: 18px;
+    padding: 0;
+    margin-right: 65px;
+    color: #fff;
+    z-index: 2;
+    
+  }
+  .t4{
+    margin-top: 18px;
+    padding: 0;
+    margin-right: 10px;
+    color: #fff;
+    z-index: 2;
+  }
+  .t1 {
+    margin-top: 18px;
+    padding: 0;
+    margin-right: 30px;
+    color: #fff;
+    z-index: 2;
+  }
+  .t2{
+    margin-top: 22px;
+    padding: 0;
+    margin-right: 65px;
+    color: #fff;
+    z-index: 2;
+  }
+  .mcont{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    flex-wrap: wrap;
+    text-align: center;
+    color: #fff;
+  }
+  .tittle{
+    min-width: 1px;
+    font-size: 60px;
+    font-family: "Noto Serif", serif;
+
+  }
+  .input{
+    width: 400px;
+    font-size: 30px;
+    margin-top: 10px;
+    height: 60px;
+    padding-top: 10px;
+    background-color: #333333;
+    border: 1px solid #fff;
+    text-align: center;
+  }
+
+  .white{
+    width: 100%;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    top: 80%;
+  }
+  .log{
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    bottom: 0px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: center;
+    align-content: center;
+    flex-wrap: wrap;
+    opacity: 0.5;
+    z-index: 2;
+  }
+  .mlog{
+    height: 50%;
+    width: 11%;
+    border-right: 1px solid #fff;
+    z-index: 2;
+  }
+  .img1{
+    width: 100%;
+    display: block;
+    height: 100%;
+    position: relative;
+    z-index: 3;
+  }
+  .mlog1{
+    height: 50%;
+    width: 10%;
+    z-index: 2;
+    
+  }
+  .mlog2{
+    height: 50%;
+    width: 10%;
+    z-index: 2;
+  }
+  .mlog3{
+    height: 50%;
+    width: 10%;
+    z-index: 2;
+  }
+  .gray{
+    width: 100%;
+    height: 100%;
+    background-color: #333333;
+    opacity: 0.7;
+    top: 0px;
+    left: 0px;
+    position: absolute;
+  }
+}
+@media screen and (max-width: 375px) {
+
+}
+@import "./pokaz.scss";
+@import "./footer1.scss";
+@import "./stati.scss";
+@import "./recomends.scss";
+@import "./last1.scss";
+@import "./last2.scss";

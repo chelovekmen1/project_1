@@ -1,0 +1,41 @@
+.recomends{
+    width: 1110px;
+    height: 745px;
+    margin: 0px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    .hesht{
+        width: 100%;
+        height: 29px;
+        font-weight: 400;
+        font-size: 21px;
+        color: #333333;
+        text-align: center;
+        font-family: "Open Sans", sans-serif;
+    }
+    .soc{
+        width: 100%;
+        height: 41px;
+        font-weight: 700;
+        font-size: 30px;
+        text-align: center;
+        font-family: "Noto Serif", serif;
+    }
+    .videos{
+        width: 100%;
+        height: 600px;
+        display: flex;
+        flex-direction: column;
+    }
+    .ryad1{
+        width: 100%;
+        height: 300px;
+        display: flex;
+    }
+    .ryad2{
+        width: 100%;
+        height: 300px;
+        display: flex;
+    }
+}
